@@ -13,3 +13,6 @@ class Calculator:
             return a/b
         else:
             return b/a
+        
+ob = Calculator()
+print(ob.add(10, 5))
